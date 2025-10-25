@@ -1,0 +1,12 @@
+*.bak
+*.bd
+bin/
+*.class
+.idea/
+*.iml
+*.log
+/logs
+out/
+.vscode/
+*.trace
+*.war

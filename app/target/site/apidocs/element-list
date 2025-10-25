@@ -1,0 +1,13 @@
+desafio
+desafio.api.controller
+desafio.api.model
+desafio.api.model.agencia
+desafio.api.model.usuario
+desafio.configuration
+desafio.exception
+desafio.mapper
+desafio.persistence.domain
+desafio.persistence.repository
+desafio.security
+desafio.service
+desafio.util
